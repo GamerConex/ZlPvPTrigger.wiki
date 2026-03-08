@@ -1,3 +1,4 @@
+
 The plugin configuration is stored in:
 
 config.yml
@@ -13,50 +14,93 @@ trigger-slot: 0
 activation-delay: 5
 deactivation-delay: 5
 
-pvp-kit:
-  enabled: false
-  armor:
-    helmet: NETHERITE_HELMET
-    chestplate: NETHERITE_CHESTPLATE
-    leggings: NETHERITE_LEGGINGS
-    boots: NETHERITE_BOOTS
+pvp-kit-enabled: false
+pvp-kit-helmet: NETHERITE_HELMET
+pvp-kit-chestplate: NETHERITE_CHESTPLATE
+pvp-kit-leggings: NETHERITE_LEGGINGS
+pvp-kit-boots: NETHERITE_BOOTS
 ```
 
+---
+
+# Configuration Documentation
+
+### system-enabled
+
+Determines whether the PvP system is active.
+
+* `true` → PvP system enabled
+* `false` → PvP system disabled
 
 ---
 
-# Configuration
+### pvp-trigger-item
 
-## system-enabled
+Specifies the item used to trigger PvP mode.
 
-You define whether the PvP system is enabled or disabled.
-
----
-
-## pvp-trigger-item
-
-You define the item used to trigger PvP.
+* Example: `DIAMOND_SWORD`
 
 ---
 
-## trigger-slot
+### trigger-slot
 
-You define the inventory slot where the item used to trigger PvP will be stored.
+Defines the inventory slot where the PvP trigger item will be placed.
 
----
-
-## activation-delay
-
-You define the delay before activating PvP.
+* Slots are zero-indexed (`0` = first slot, `1` = second slot, etc.)
 
 ---
 
-## deactivation-delay
+### activation-delay
 
-You define the delay before deactivating PvP.
+The number of seconds before PvP mode activates after triggering.
+
+* Example: `5` → activates 5 seconds after use
 
 ---
 
-## pvp-kit
+### deactivation-delay
 
-You define the kit that players will have in PvP.
+The number of seconds before PvP mode deactivates.
+
+* Example: `5` → deactivates 5 seconds after ending combat
+
+---
+
+### pvp-kit-enabled
+
+Whether the PvP kit should be given to players.
+
+* `true` → give kit
+* `false` → do not give kit
+
+---
+
+### pvp-kit-helmet
+
+Helmet given when PvP kit is enabled.
+
+* Example: `NETHERITE_HELMET`
+
+---
+
+### pvp-kit-chestplate
+
+Chestplate given when PvP kit is enabled.
+
+* Example: `NETHERITE_CHESTPLATE`
+
+---
+
+### pvp-kit-leggings
+
+Leggings given when PvP kit is enabled.
+
+* Example: `NETHERITE_LEGGINGS`
+
+---
+
+### pvp-kit-boots
+
+Boots given when PvP kit is enabled.
+
+* Example: `NETHERITE_BOOTS`
