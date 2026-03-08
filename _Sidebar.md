@@ -8,8 +8,8 @@
 
 ## Configuration
 
-- Configuration
-- Messages
+- [Configuration](https://github.com/GamerConex/ZlPvPTrigger/wiki/Configuration)
+- [Messages](https://github.com/GamerConex/ZlPvPTrigger/wiki/Messages)
 
 ---
 
