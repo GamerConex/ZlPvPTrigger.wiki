@@ -47,12 +47,9 @@ ZlPvPTrigger supports the following server software:
 # Supported Minecraft Versions
 
 Minimum version
-
 1.16.5
 
-
 Maximum supported version
-
 1.21.x
 
 The plugin avoids NMS usage to ensure maximum compatibility between Minecraft versions.
