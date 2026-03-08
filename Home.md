@@ -48,6 +48,7 @@ ZlPvPTrigger supports the following server software:
 
 Minimum version
 1.16.5
+
 Maximum supported version
 1.21.x
 
