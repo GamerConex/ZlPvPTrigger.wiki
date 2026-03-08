@@ -6,10 +6,10 @@ The plugin allows players to manually activate PvP by holding an activating item
 
 This allows PvP to be safely introduced into protected environments such as:
 
-• Lobbies
-• Spawn Zones
-• Protected Regions
-• Role-Playing Zones
+* Lobbies
+* Spawn Zones
+* Protected Regions
+* Role-Playing Zones
 
 The system ensures that **PvP is always voluntary** and only occurs between players who intentionally activate it.
 
@@ -18,17 +18,12 @@ The system ensures that **PvP is always voluntary** and only occurs between play
 
 # Main Features
 
-• Customizable Item Trigger
-
-• Inventory Locker
-
-• Customizable PvP Armor Kit
-
-• Inventory Exploit Prevention
-
-• WorldGuard Compatibility
-
-• Fully Configurable Messages
+* Customizable Item Trigger
+* Inventory Locker
+* Customizable PvP Armor Kit
+* Inventory Exploit Prevention
+* WorldGuard Compatibility
+* Fully Configurable Messages
 
 ---
 
@@ -36,10 +31,10 @@ The system ensures that **PvP is always voluntary** and only occurs between play
 
 ZlPvPTrigger is compatible with the following server software:
 
-• Paper
-• Spigot
-• Bukkit
-• Purpur
+* Paper
+* Spigot
+* Bukkit
+* Purpur
 
 ---
 
