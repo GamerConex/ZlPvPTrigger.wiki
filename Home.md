@@ -1,49 +1,54 @@
 # ZlPvPTrigger
 
-**ZlPvPTrigger** is a voluntary PvP activation system designed for Minecraft servers that want controlled PvP mechanics inside protected areas such as lobbies or safe zones.
+ZlPvPTrigger is a professional voluntary PvP activation system designed for Minecraft servers.
 
-Instead of enabling PvP globally, players can activate PvP mode manually by holding a trigger item for a configurable amount of time.
+The plugin allows players to manually enable PvP by holding a trigger item for a configurable amount of time.
 
-This allows servers to support PvP interactions even in protected regions managed by plugins such as WorldGuard.
+This makes it possible to safely introduce PvP inside protected environments such as:
+
+• Lobbies  
+• Spawn areas  
+• Protected regions  
+• Roleplay zones  
+
+The system ensures that **PvP is always voluntary** and only occurs between players who intentionally activate PvP mode.
 
 ---
 
-## Features
+# Key Features
 
-• Voluntary PvP system  
-• Works in protected regions  
-• Compatible with WorldGuard  
-• Trigger item activation  
+• Voluntary PvP activation  
+• Trigger item system  
 • Fixed inventory slot protection  
-• Anti-exploit protection  
-• Activation and deactivation timers  
+• PvP activation timer  
+• PvP deactivation timer  
 • Optional PvP armor kit  
-• Inventory restoration system  
-• Anti-duplication protection  
+• Full inventory restoration  
+• Anti duplication protection  
+• Inventory exploit prevention  
+• WorldGuard compatibility  
 • Automatic Modrinth update checker  
 • Fully configurable messages  
-• No NMS (maximum compatibility)
+• Clean modular architecture  
+• No NMS usage
 
 ---
 
-## Supported Platforms
+# Supported Platforms
 
-- Paper
-- Spigot
-- Bukkit
+ZlPvPTrigger supports the following server software:
 
----
-
-## Supported Minecraft Versions
-1.16.5 → 1.21.x
+• Paper  
+• Spigot  
+• Bukkit  
 
 ---
 
-## Quick Navigation
+# Supported Minecraft Versions
 
-- Installation
-- Configuration
-- Commands
-- Permissions
-- How PvP Works
-- FAQ
+Minimum version
+1.16.5
+Maximum supported version
+1.21.x
+
+The plugin avoids NMS usage to ensure maximum compatibility between Minecraft versions.
