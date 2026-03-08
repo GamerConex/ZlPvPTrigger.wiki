@@ -1,8 +1,7 @@
 ## ZlPvPTrigger
 
-- [Home](https://github.com/GamerConex/ZlPvPTrigger/wiki/)
+- [Home](https://github.com/GamerConex/ZlPvPTrigger/wiki/Home)
 - [Installation](https://github.com/GamerConex/ZlPvPTrigger/wiki/Installation)
-- [Quick Start](https://github.com/GamerConex/ZlPvPTrigger/wiki/Quick-Start)
 
 ---
 
@@ -15,36 +14,28 @@
 
 ## Core Systems
 
-- How PvP Works
-- Trigger Item System
-- PvP Kit System
-- Inventory Protection
+- [How PvP Works](https://github.com/GamerConex/ZlPvPTrigger/wiki/How-PvP-Works)
+- [Inventory Blocker](https://github.com/GamerConex/ZlPvPTrigger/wiki/Inventory-Blocker)
+- [Fly Blocker](https://github.com/GamerConex/ZlPvPTrigger/wiki/Fly-Blocker)
+- [PvP Kit](https://github.com/GamerConex/ZlPvPTrigger/wiki/PvP-Kit)
 
 ---
 
 ## Compatibility
 
-- WorldGuard Compatibility
-
----
-
-## Technical
-
-- Anti Exploit System
-- Update Checker
-- API
+- [WorldGuard Compatibility](https://github.com/GamerConex/ZlPvPTrigger/wiki/WorldGuard-Compatibility)
 
 ---
 
 ## Administration
 
-- Commands
-- Permissions
+- [Commands](https://github.com/GamerConex/ZlPvPTrigger/wiki/Commands)
+- [Permissions](https://github.com/GamerConex/ZlPvPTrigger/wiki/Permissions)
 
 ---
 
 ## Help
 
-- Troubleshooting
-- FAQ
-- Support
+- [Troubleshooting](https://github.com/GamerConex/ZlPvPTrigger/wiki/Troubleshooting)
+- [FAQ](https://github.com/GamerConex/ZlPvPTrigger/wiki/FAQ)
+- [Support](https://github.com/GamerConex/ZlPvPTrigger/wiki/Support)
