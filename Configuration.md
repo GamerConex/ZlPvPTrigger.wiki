@@ -6,6 +6,7 @@ config.yml
 
 # Default Configuration
 
+```yaml
 system-enabled: true
 pvp-trigger-item: DIAMOND_SWORD
 trigger-slot: 0
@@ -19,6 +20,7 @@ pvp-kit:
     chestplate: NETHERITE_CHESTPLATE
     leggings: NETHERITE_LEGGINGS
     boots: NETHERITE_BOOTS
+```
 
 
 ---
