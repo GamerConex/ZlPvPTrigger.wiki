@@ -19,10 +19,15 @@ The system ensures that **PvP is always voluntary** and only occurs between play
 # Main Features
 
 • Customizable Item Trigger
+
 • Inventory Locker
+
 • Customizable PvP Armor Kit
+
 • Inventory Exploit Prevention
+
 • WorldGuard Compatibility
+
 • Fully Configurable Messages
 
 ---
