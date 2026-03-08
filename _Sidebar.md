@@ -1,7 +1,7 @@
 ## ZlPvPTrigger
 
-- Home
-- Installation
+- [Home](https://github.com/GamerConex/ZlPvPTrigger/wiki/)
+- [Installation](https://github.com/GamerConex/ZlPvPTrigger/wiki/installation)
 - Quick Start
 
 ---
