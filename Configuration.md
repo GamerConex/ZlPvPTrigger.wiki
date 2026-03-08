@@ -13,18 +13,14 @@ activation-delay: 5
 deactivation-delay: 5
 
 pvp-kit:
+  enabled: false
+  armor:
+    helmet: NETHERITE_HELMET
+    chestplate: NETHERITE_CHESTPLATE
+    leggings: NETHERITE_LEGGINGS
+    boots: NETHERITE_BOOTS
 
-enabled: false
 
-armor:
-
-helmet: NETHERITE_HELMET
-
-chestplate: NETHERITE_CHESTPLATE
-
-leggings: NETHERITE_LEGGINGS
-
-boots: NETHERITE_BOOTS
 ---
 
 # Configuration
