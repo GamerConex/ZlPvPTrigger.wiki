@@ -30,7 +30,6 @@
 ## Administration
 
 - [Commands](https://github.com/GamerConex/ZlPvPTrigger/wiki/Commands)
-- [Permissions](https://github.com/GamerConex/ZlPvPTrigger/wiki/Permissions)
 
 ---
 
