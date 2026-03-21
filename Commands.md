@@ -2,114 +2,171 @@ ZlPvPTrigger provides a simple and efficient command system to manage the plugin
 
 All commands are handled through the main command:
 
+```text
 /zlpvptrigger <subcommand>
+````
 
-Available Commands
-/zlpvptrigger help
+---
 
-Description:
+# Available Commands
+
+## /zlpvptrigger help
+
+**Description:**
 Displays the help menu with all available commands.
 
-Usage:
+**Usage:**
+
+```text
 /zlpvptrigger help
+```
 
-Permission:
+**Permission:**
+
+```
 zlpvptrigger.admin
+```
 
-Notes:
+**Notes:**
 This command is also executed when no arguments are provided.
 
-***
+---
 
-/zlpvptrigger version
+## /zlpvptrigger version
 
-Description:
+**Description:**
 Shows the current version of the plugin.
 
-Usage:
+**Usage:**
+
+```text
 /zlpvptrigger version
+```
 
-Permission:
+**Permission:**
+
+```
 zlpvptrigger.admin
+```
 
-***
+---
 
-/zlpvptrigger support
+## /zlpvptrigger support
 
-Description:
+**Description:**
 Provides the official support link.
 
-Usage:
+**Usage:**
+
+```text
 /zlpvptrigger support
+```
 
-Output:
+**Output:**
+
+```text
 https://discord.gg/Y6HGkgW2YS
+```
 
-Permission:
+**Permission:**
+
+```
 zlpvptrigger.admin
+```
 
-***
+---
 
+## /zlpvptrigger reload
+
+**Description:**
+Reloads all plugin configurations, including `config.yml` and `messages.yml`.
+
+**Usage:**
+
+```text
 /zlpvptrigger reload
+```
 
-Description:
-Reloads all plugin configurations, including config.yml and messages.yml.
+**Permission:**
 
-Usage:
-/zlpvptrigger reload
-
-Permission:
+```
 zlpvptrigger.admin
+```
 
-***
+---
 
-/zlpvptrigger on
+## /zlpvptrigger on
 
-Description:
+**Description:**
 Enables the PvP system globally.
 
-Usage:
+**Usage:**
+
+```text
 /zlpvptrigger on
+```
 
-Permission:
+**Permission:**
+
+```
 zlpvptrigger.admin
+```
 
-***
+---
 
-/zlpvptrigger off
+## /zlpvptrigger off
 
-Description:
+**Description:**
 Disables the PvP system globally and removes PvP mode from all online players.
 
-Usage:
+**Usage:**
+
+```text
 /zlpvptrigger off
+```
 
-Permission:
+**Permission:**
+
+```
 zlpvptrigger.admin
+```
 
-***
+---
 
-Permission System
+# Permission System
 
 The plugin uses a single administrative permission:
 
+```
 zlpvptrigger.admin
+```
 
 This permission is required for all commands.
 
+---
+
+# Tab Completion
+
 Available suggestions:
+
+```
 reload, help, support, version, off, on
+```
 
 The system automatically filters suggestions based on the typed input.
 
-Behavior Details
+---
+
+# Behavior Details
 
 • If no arguments are provided, the help menu is shown
 • Unknown subcommands will return an error message
 • Commands are case-insensitive
 • Console execution is fully supported
 
-Summary
+---
+
+# Summary
 
 The command system is designed to be:
 
